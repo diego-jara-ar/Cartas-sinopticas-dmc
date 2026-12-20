@@ -1,13 +1,13 @@
 {
-  "emision": "20261220 00:00 UTC",
-  "archivo_carta": "carta_sinoptica_20261220-00UTC.jpg",
+  "emision": "20261220 12:00 UTC",
+  "archivo_carta": "carta_sinoptica_20261220-12UTC.jpg",
   "fuente": "https://archivos.meteochile.gob.cl/portaldmc/cartaSinoptica/vercarta.php",
   "zonas": {
     "Zona norte": "Bajas presiones en superficie",
-    "Zona centro": "Corriente en chorro y Altas presiones",
-    "Zona sur": "Presencia de un frente ocluido y Altas presiones",
-    "Zona austral": "Inestabilidad post frontal",
-    "Archipiélago Juan Fernández": "Altas presiones",
+    "Zona centro": "Baja térmica y Altas presiones",
+    "Zona sur": "Altas presiones",
+    "Zona austral": "Presencia de un frente frío",
+    "Archipiélago Juan Fernández": "Aproximación de un frente cálido y Río atmosférico",
     "Isla de Pascua": "Altas presiones"
   }
 }
