@@ -1,11 +1,11 @@
 {
-  "emision": "20261221 12:00 UTC",
-  "archivo_carta": "carta_sinoptica_20261221-12UTC.jpg",
+  "emision": "20261222 00:00 UTC",
+  "archivo_carta": "carta_sinoptica_20261222-00UTC.jpg",
   "fuente": "https://archivos.meteochile.gob.cl/portaldmc/cartaSinoptica/vercarta.php",
   "zonas": {
-    "Zona norte": "Bajas presiones en superficie y Dorsal en altura",
-    "Zona centro": "Bajas presiones en superficie, Altas presiones, Presencia de un frente frío y Corriente en chorro",
-    "Zona sur": "Presencia de un frente frío, Inestabilidad post frontal, Tormentas eléctricas, Corriente en chorro y Presencia de un frente ocluido",
+    "Zona norte": "Bajas presiones en superficie y Tormentas eléctricas",
+    "Zona centro": "Baja térmica, Corriente en chorro y Altas presiones",
+    "Zona sur": "Corriente en chorro, Presencia de un frente ocluido, Río atmosférico y Centro de bajas presiones",
     "Zona austral": "Altas presiones y Alta de bloqueo",
     "Archipiélago Juan Fernández": "Altas presiones y Corriente en chorro",
     "Isla de Pascua": "Altas presiones y Corriente en chorro"
