@@ -1,0 +1,13 @@
+{
+  "emision": "20261231 00:00 UTC",
+  "archivo_carta": "carta_sinoptica_20261231-00UTC.jpg",
+  "fuente": "https://archivos.meteochile.gob.cl/portaldmc/cartaSinoptica/vercarta.php",
+  "zonas": {
+    "Zona norte": "Bajas presiones en superficie",
+    "Zona centro": "Baja térmica",
+    "Zona sur": "Altas presiones",
+    "Zona austral": "Inestabilidad atmosférica y Corriente en chorro",
+    "Archipiélago Juan Fernández": "Altas presiones",
+    "Isla de Pascua": "Altas presiones"
+  }
+}
