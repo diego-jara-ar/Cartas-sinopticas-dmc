@@ -1,10 +1,12 @@
 {
-  "emision": "20270101 00:00 UTC",
-  "archivo_carta": "carta_sinoptica_20270101-00UTC.jpg",
+  "emision": "20270101 12:00 UTC",
+  "archivo_carta": "carta_sinoptica_20270101-12UTC.jpg",
   "fuente": "https://archivos.meteochile.gob.cl/portaldmc/cartaSinoptica/vercarta.php",
   "zonas": {
-    "Zona norte": "Bajas presiones en superficie y Tormentas eléctricas",
-    "Zona centro": "Vaguada costera",
+    "Zona norte": "Bajas presiones en superficie y Dorsal en altura",
+    "Zona centro": "Baja térmica y Dorsal en altura",
+    "Zona sur": "Baja térmica",
+    "Zona austral": "Altas presiones y Inestabilidad atmosférica",
     "Archipiélago Juan Fernández": "Altas presiones",
     "Isla de Pascua": "Altas presiones"
   }
